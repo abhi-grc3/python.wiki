@@ -1,0 +1,23 @@
+### Welcome to the Python/NLP wiki!
+
+This page contains python/NLP resource links.
+
+Python:
+
+https://www.hackerrank.com/domains/python[Python Programming]
+
+https://developers.google.com/edu/python[Python Programming-2]
+
+https://jalammar.github.io/visual-numpy/[Visual Guide to Numpy]
+
+https://jalammar.github.io/gentle-visual-intro-to-data-analysis-python-pandas/[Visual Guide to Pandas]
+
+https://jalammar.github.io/visualizing-pandas-pivoting-and-reshaping/[Visual Guide to Pandas-2]
+
+NLP:
+
+https://jalammar.github.io/illustrated-word2vec/[Text Encoding Intro]
+
+https://jalammar.github.io/illustrated-word2vec/[Text Encoding and Recommendation Intro]
+
+https://jalammar.github.io/a-visual-guide-to-using-bert-for-the-first-time/[Bert Intro]
